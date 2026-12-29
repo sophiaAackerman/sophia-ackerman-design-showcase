@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Single-page site: sections live in `src/components/site/`, all copy and image pointers in `src/components/site/content.ts` — keeps verbatim owner copy in one place.
+- Design tokens and paper/tape/check utilities live in `src/styles.css`; components use tokens only.
